@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: "Poppins";
+  font-size: 20px;   /* increase this */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #111;
+  color: white;
+}
+
+.navbar a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+/* CENTER */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+/* CARD */
+.card {
+  width: 1000px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.card p {
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* INPUT */
+.inputBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.inputBox input {
+  flex: 1;
+  padding: 10px;
+}
+
+.inputBox select {
+  padding: 10px;
+}
+
+.inputBox button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+/* TASK */
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f1f1f1;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+}
+
+.task span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.task.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* PRIORITY */
+.priority {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.priority.low {
+  background: #d4edda;
+  color: #155724;
+}
+
+.priority.medium {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.priority.high {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+}
